@@ -1,0 +1,26 @@
+{
+  "name": "Замок 24 — вскрытие замков в Нефтекамске",
+  "short_name": "Замок 24",
+  "description": "Аварийная служба вскрытия замков в Нефтекамске. Круглосуточно, без повреждений, мастер за 15–20 минут.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b1524",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
